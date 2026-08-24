@@ -10,7 +10,7 @@ function App() {
         <h1 className="font-black text-5xl text-center md:w-2/3 md:mx-auto">
             Patiens checker {""}
             <span className="text-indigo-700">
-              Veterinaria
+              Veterinary
             </span>
         </h1>
         <div className="mt-12 md:flex">

@@ -37,11 +37,11 @@ export default function PatientForm() {
     }
     return (
       <div className="md:w-1/2 lg:w-2/5 mx-5">
-          <h2 className="font-black text-3xl text-center">Seguimiento Pacientes</h2>
+          <h2 className="font-black text-3xl text-center">Patients</h2>
   
           <p className="text-lg mt-5 text-center mb-10">
-              Añade Pacientes y {''}
-              <span className="text-indigo-600 font-bold">Administralos</span>
+              add patients and {''}
+              <span className="text-indigo-600 font-bold">check</span>
           </p>
   
           <form 
@@ -51,15 +51,15 @@ export default function PatientForm() {
           >
                 <div className="mb-5">
                     <label htmlFor="name" className="text-sm uppercase font-bold">
-                        Paciente 
+                        Patient 
                     </label>
                     <input  
                         id="name"
                         className="w-full p-3  border border-gray-100"  
                         type="text" 
-                        placeholder="Nombre del Paciente" 
+                        placeholder="Patient Name" 
                         {...register("name",{
-                            required: "el nombre es obligatorio"
+                            required: "The name is mandatory."
                         })}
                     />
                     {errors.name&&(
@@ -73,15 +73,15 @@ export default function PatientForm() {
   
                 <div className="mb-5">
                   <label htmlFor="caretaker" className="text-sm uppercase font-bold">
-                      Propietario 
+                    caretaker 
                   </label>
                   <input  
                       id="caretaker"
                       className="w-full p-3  border border-gray-100"  
                       type="text" 
-                      placeholder="Nombre del Propietario" 
+                      placeholder="Caretaker name" 
                       {...register("caretaker",{
-                        required: "el Propetario es obligatorio"
+                        required: "The caretaker is mandatory."
                     })}
                   />
                   {errors.caretaker&&(
@@ -99,9 +99,9 @@ export default function PatientForm() {
                     id="email"
                     className="w-full p-3  border border-gray-100"  
                     type="email" 
-                    placeholder="Email de Registro" 
+                    placeholder="Email" 
                     {...register("email", {
-                        required: "El Email es Obligatorio",
+                        required: "The Email is mandatory.",
                         pattern: {
                           value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
                           message: 'Email No Válido'
@@ -117,14 +117,14 @@ export default function PatientForm() {
   
               <div className="mb-5">
                   <label htmlFor="date" className="text-sm uppercase font-bold">
-                      Fecha Alta 
+                      Date check in 
                   </label>
                   <input  
                       id="date"
                       className="w-full p-3  border border-gray-100"  
                       type="date" 
                       {...register("date",{
-                        required: "la fecha es obligatorio"
+                        required: "The date is mandatory."
                     })}
                   />
                   {errors.date&&(
@@ -136,14 +136,14 @@ export default function PatientForm() {
               
               <div className="mb-5">
                   <label htmlFor="symptoms" className="text-sm uppercase font-bold">
-                  Síntomas 
+                  Symptoms 
                   </label>
                   <textarea  
                       id="symptoms"
                       className="w-full p-3  border border-gray-100"  
-                      placeholder="Síntomas del paciente"
+                      placeholder="symptoms"
                       {...register("symptoms",{
-                        required: "los sintomas son obligatorio"
+                        required: "The presence of symptoms is mandatory."
                     })}
                   ></textarea>
                 {errors.symptoms&&(
@@ -156,7 +156,7 @@ export default function PatientForm() {
               <input
                   type="submit"
                   className="bg-indigo-600 w-full p-3 text-white uppercase font-bold hover:bg-indigo-700 cursor-pointer transition-colors"
-                  value='Guardar Paciente'
+                  value='Save Patient'
               />
           </form> 
       </div>
